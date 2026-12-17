@@ -1,0 +1,18 @@
+{
+  "name": "quickmatatu-web",
+  "version": "1.0.0",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "web": "expo start --web",
+    "build": "npx expo export --platform web"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "~55.0.10",
+    "expo": "~55.0.17",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "react-native": "0.83.2",
+    "react-native-web": "^0.21.0"
+  }
+}
