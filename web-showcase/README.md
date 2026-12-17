@@ -8,4 +8,4 @@ From this directory run npm ci, then npx expo export --platform web. The static 
 
 ## Deploy a new Vercel project
 
-Create a Vercel project named quickmatatu-web, connect this repository, and set Root Directory to web-showcase. This keeps the existing root Vercel configuration and API deployment unchanged. The Vercel config here builds the static Expo web app and permits the portfolio origin to frame it. After the first deployment, use its assigned production domain in the portfolio LIVE entry.
+Create a Vercel project named quickmatatu-web, connect this repository, set Root Directory to web-showcase, and set the Production Branch to web-showcase. This keeps the existing root Vercel configuration and API deployment unchanged. The Vercel config here builds the static Expo web app and permits the portfolio origin to frame it. After the first deployment, use its assigned production domain in the portfolio LIVE entry.
